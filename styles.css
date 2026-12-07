@@ -124,7 +124,7 @@ a {
 
 .nav-links {
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
   gap: 6px;
 }
 
@@ -168,8 +168,7 @@ a {
 }
 
 .section-grid,
-.section,
-.contact-section {
+.section {
   margin-top: 44px;
 }
 
@@ -277,8 +276,7 @@ h3 {
   line-height: 1.65;
 }
 
-.hero-actions,
-.contact-actions {
+.hero-actions {
   position: relative;
   z-index: 1;
   display: flex;
@@ -330,10 +328,6 @@ h3 {
 .metric-card,
 .radar-card,
 .work-card,
-.leadership-card,
-.interview-card,
-.capability-card,
-.process-card,
 .quote-card {
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -371,13 +365,8 @@ h3 {
 .profile-card p,
 .radar-card p,
 .section-heading p,
-.leadership-card p,
-.interview-card li,
-.capability-card p,
 .timeline-item p,
-.process-card p,
 .quote-card p,
-.contact-section p,
 .work-card p {
   color: var(--muted);
   line-height: 1.72;
@@ -669,92 +658,6 @@ h3 {
   font-weight: 800;
 }
 
-.leadership-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(360px, 0.42fr);
-  gap: 20px;
-}
-
-.leadership-main {
-  display: grid;
-  gap: 20px;
-}
-
-.leadership-card {
-  padding: 24px;
-  background: #ffffff;
-}
-
-.leadership-card.large {
-  min-height: 232px;
-  padding: 34px;
-  background:
-    linear-gradient(120deg, rgba(23, 107, 255, 0.08), transparent 44%),
-    linear-gradient(35deg, rgba(0, 167, 142, 0.08), transparent 52%),
-    #ffffff;
-}
-
-.leadership-card.clickable {
-  cursor: pointer;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.leadership-card.clickable:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-}
-
-.leadership-card.large h3 {
-  max-width: 900px;
-  font-size: clamp(1.44rem, 2vw, 2.25rem);
-  line-height: 1.18;
-}
-
-.leadership-pillars {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.interview-card {
-  padding: 28px;
-  background: #ffffff;
-}
-
-.interview-card ul {
-  display: grid;
-  gap: 16px;
-  padding: 0;
-  margin: 24px 0 0;
-  list-style: none;
-}
-
-.interview-card li {
-  padding-left: 18px;
-  border-left: 2px solid var(--accent);
-}
-
-.capability-grid {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(178px, 1fr));
-  gap: 16px;
-  overflow-x: auto;
-  padding-bottom: 4px;
-}
-
-.capability-card {
-  min-height: 220px;
-  padding: 22px;
-  background: #ffffff;
-}
-
-.capability-card strong {
-  display: block;
-  margin-bottom: 28px;
-  color: var(--accent-2);
-  font-size: 1.48rem;
-}
-
 .timeline {
   position: relative;
   display: grid;
@@ -870,33 +773,6 @@ h3 {
   font-size: 0.95rem;
 }
 
-.process-rail {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(170px, 1fr));
-  gap: 14px;
-  overflow-x: auto;
-  padding-bottom: 6px;
-}
-
-.process-card {
-  min-height: 246px;
-  padding: 20px;
-  background: #ffffff;
-}
-
-.process-card .step {
-  display: grid;
-  place-items: center;
-  width: 42px;
-  height: 42px;
-  margin-bottom: 24px;
-  border: 1px solid var(--line-strong);
-  border-radius: 50%;
-  color: var(--accent-2);
-  font-weight: 900;
-  background: #f4faff;
-}
-
 .quote-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -920,32 +796,8 @@ h3 {
   margin: 20px 0 0;
 }
 
-.contact-section {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 28px;
-  align-items: center;
-  padding: 38px;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius);
-  background:
-    linear-gradient(135deg, rgba(23, 107, 255, 0.1), transparent 42%),
-    linear-gradient(35deg, rgba(0, 167, 142, 0.11), transparent 46%),
-    #ffffff;
-  box-shadow: var(--soft-shadow);
-}
-
-.contact-section h2 {
-  max-width: 980px;
-  font-size: clamp(1.5rem, 2.35vw, 2.45rem);
-}
-
 .project-platform-card h2 {
   font-size: clamp(1.24rem, 1.8vw, 1.86rem);
-}
-
-.contact-section p {
-  max-width: 720px;
 }
 
 .case-dialog {
@@ -1202,15 +1054,8 @@ main#projectRoot > section.project-hero > div.project-info-card > div.project-in
     min-height: auto;
   }
 
-  .section-heading,
-  .leadership-layout,
-  .contact-section {
+  .section-heading {
     grid-template-columns: 1fr;
-  }
-
-  .capability-grid,
-  .process-rail {
-    grid-template-columns: repeat(3, minmax(220px, 1fr));
   }
 
   .project-nav {
@@ -1276,13 +1121,11 @@ main#projectRoot > section.project-hero > div.project-info-card > div.project-in
   }
 
   .section-grid,
-  .section,
-  .contact-section {
+  .section {
     margin-top: 31px;
   }
 
-  .hero-copy,
-  .contact-section {
+  .hero-copy {
     padding: 26px;
   }
 
@@ -1299,7 +1142,6 @@ main#projectRoot > section.project-hero > div.project-info-card > div.project-in
   .hero-panel,
   .hero-metrics,
   .work-grid,
-  .leadership-pillars,
   .quote-grid,
   .dialog-grid {
     grid-template-columns: 1fr;
@@ -1424,8 +1266,7 @@ main#projectRoot > section.project-hero > div.project-info-card > div.project-in
     width: 100%;
   }
 
-  .hero-actions,
-  .contact-actions {
+  .hero-actions {
     width: 100%;
   }
 }

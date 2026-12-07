@@ -3,10 +3,7 @@ const content = {
     brandName: "何浩 / Hao He",
     brandRole: "高级设计主管 / 设计总监",
     navWork: "设计项目",
-    navLeadership: "设计管理",
     navExperience: "工作经历",
-    navProcess: "设计策略",
-    navContact: "联系方式",
     heroEyebrow: "Senior Design Manager / Design Director / AI Product Design",
     heroTitle: "10+年设计经验，6年设计管理，AI 设计、B端SaaS 与 C端体验增长。",
     heroText:
@@ -21,52 +18,16 @@ const content = {
     workEyebrow: "Selected Projects",
     workTitle: "设计项目",
 
-    leadershipEyebrow: "Leadership",
-    leadershipTitle: "设计领导力",
-    teamLabel: "Team & Operating Model",
-    teamTitle: "管理 12-20 人设计团队，主导团队从传统交付向 AI 驱动设计运营转型。",
-    teamText:
-      "在美团带领20人设计团队，建立 AI 辅助设计工作流，单人设计产出效率提升2倍，人力成本节约30%；在阿里带领6人团队，团队成员年度晋升率达50%，留存率100%。",
-    interviewLabel: "Professional Summary",
-    interviewTitle: "经历总结",
-    capabilityEyebrow: "Capability Matrix",
-    capabilityTitle: "个人优势",
     experienceEyebrow: "Experience",
     experienceTitle: "工作经历",
-    processEyebrow: "Design Process",
-    processTitle: "设计策略",
     proofEyebrow: "Career Highlights",
     proofTitle: "职业亮点",
-    contactEyebrow: "Contact",
-    contactTitle: "欢迎联系",
-    contactText: "邮箱：hehaoneo@gmail.com，微信：hehaoneo",
-    contactSecondary: "回到顶部",
     caseCta: "查看完整详情",
     metrics: [
       ["10+年", "互联网设计经验"],
       ["6年", "设计管理实战"],
       ["20人", "最大团队规模"],
       ["10+", "产品线覆盖"],
-    ],
-    pillars: [
-      ["AI设计转型", "主导设计团队完成 AI 工具链升级，建立 AI 辅助设计工作流，设计产出效率提升2倍。"],
-      ["设计体系构建", "主导多套企业级 Design System 从0到1搭建，覆盖10+产品线，设计资产复用率提升50%。"],
-      ["业务结果导向", "用 CSAT、NPS、工单量、续签率等指标度量设计价值，推动客户满意度和业务续签目标达成。"],
-    ],
-    interviewSignals: [
-      "12年互联网设计经验，6年设计管理实战，最大管理20人团队。",
-      "美团负责餐饮 SaaS 智能化设计、AI智能助手、C端小程序、B端PC、POS、APP等核心产品。",
-      "阿里主导 ASCP Design System 3.0，覆盖 ERP / OMS / SaaS 等10+核心产品。",
-      "SAP参与 Fiori Design 设计体系共建，服务全球40+设计师团队。",
-      "同济大学设计艺术学硕士，西南科技大学工业设计，具备设计理论、业务落地和全球协作背景。",
-    ],
-    capabilities: [
-      ["01", "设计领导力", "设计体系构建、团队从0组建、人才培养与晋升体系、绩效管理、设计运营。"],
-      ["02", "AI产品设计", "AI商家助手、AI点餐，以及 AI 用户研究和 AI 辅助设计工作流。"],
-      ["03", "B端SaaS设计", "餐饮SaaS、ERP、OMS、AEM、PC、POS、APP 等复杂业务系统设计。"],
-      ["04", "C端小程序设计", "美团商家小程序、点餐、会员活动、积分商城和大客定制化体验。"],
-      ["05", "国际化设计", "Lazada/Daraz 东南亚本地化、Meituan SaaS 海外设计体系、SAP 全球协作经验。"],
-      ["06", "设计度量", "CSAT、NPS、工单量、复用率、效率、人效和业务续签等设计价值度量。"],
     ],
     timeline: [
       {
@@ -94,14 +55,6 @@ const content = {
         logo: "assets/logos/sap.svg",
       },
     ],
-    process: [
-      ["01", "诊断业务", "从商家经营、供应链、国际化、本地化和AI智能化场景中识别核心问题。"],
-      ["02", "定义策略", "把业务指标、用户需求、产品约束和组织目标转化为设计策略与团队目标。"],
-      ["03", "搭建设计系统", "通过 Design System、组件库、设计规范和设计资产沉淀提升规模化交付效率。"],
-      ["04", "AI增强流程", "引入 ChatGPT、Codex、Claude、Figma AI、MasterGo AI 等工具，提升设计产出和人效。"],
-      ["05", "度量设计价值", "用 CSAT、NPS、复用率、工单量、迭代周期和续签率衡量设计结果。"],
-      ["06", "培养团队", "建立人才培养、设计培训、绩效管理和设计文化，让团队从交付走向业务共创。"],
-    ],
     quotes: [
       ["美团经历", "主导餐饮 SaaS 产品智能化设计、AI智能助手和多端设计体系，覆盖10+产品线，推动团队完成AI设计转型。"],
       ["阿里经历", "主导 ASCP Design System 3.0，建立客户体验管理闭环，推动CSAT提升和业务指标超额完成。"],
@@ -112,10 +65,7 @@ const content = {
     brandName: "Hao He",
     brandRole: "Senior Design Manager / Design Lead",
     navWork: "Work",
-    navLeadership: "Leadership",
     navExperience: "Experience",
-    navProcess: "Process",
-    navContact: "Contact",
     heroEyebrow: "Senior Design Manager / Design Lead / AI Product Design",
     heroTitle: "10+ years of design experience, 6 years in design management, driving AI design, B2B SaaS, and consumer experience growth.",
     heroText:
@@ -132,55 +82,17 @@ const content = {
     workTitle: "Design Projects",
     workText:
       "The homepage uses verified facts only: project title, direction, platform scope, tags, and image count. Detail pages show all images.",
-    leadershipEyebrow: "Leadership",
-    leadershipTitle: "Design Leadership",
-    leadershipText: "Experience across Meituan, Alibaba, and SAP, with proven team leadership, design systems, AI transformation, internationalization, and business enablement.",
-    teamLabel: "Team & Operating Model",
-    teamTitle: "Led 12-20 member design teams and drove the transition from traditional delivery to AI-driven design operations.",
-    teamText:
-      "At Meituan, established an AI-augmented design workflow that doubled per-person design output and cut labor costs by 30%. At Alibaba, led a 6-person design team with 50% annual promotion rate and 100% retention.",
-    interviewLabel: "Professional Summary",
-    interviewTitle: "Experience Summary",
-    capabilityEyebrow: "Capability Matrix",
-    capabilityTitle: "Personal Strengths",
     experienceEyebrow: "Experience",
     experienceTitle: "Work Experience",
     experienceText: "Career experience is organized through product design, business complexity, and leadership scope.",
-    processEyebrow: "Design Process",
-    processTitle: "Design Strategy",
     proofEyebrow: "Portfolio Evidence",
     proofTitle: "Career Highlights",
-    contactEyebrow: "Contact",
-    contactTitle: "Get in Touch",
-    contactText:
-      "Email: hehaoneo@gmail.com, WeChat: hehaoneo",
-    contactSecondary: "Back to Top",
     caseCta: "View full case",
     metrics: [
       ["10+Y", "Design Experience"],
       ["6Y", "Design Management"],
       ["20", "Largest Team Size"],
       ["10+", "Product Lines"],
-    ],
-    pillars: [
-      ["AI Transformation", "Led AI-driven design workflow upgrades and doubled design output through AI-assisted operations."],
-      ["Design Systems", "Built multiple enterprise-grade design systems from 0 to 1, supporting 10+ product lines and improving asset reuse by 50%."],
-      ["Business Impact", "Measured design value through CSAT, NPS, ticket volume, renewal rate, efficiency, and asset reuse."],
-    ],
-    interviewSignals: [
-      "10+ years of design experience and 6 years of design management, leading teams up to 20 members.",
-      "Owned intelligent restaurant SaaS design, AI assistant products, consumer mini programs, B2B PC, POS, and APP at Meituan.",
-      "Created ASCP Design System 3.0 at Alibaba, covering 10+ ERP, OMS, and SaaS products.",
-      "Co-developed SAP Fiori Design system and supported a global team of 40+ designers.",
-      "An MA in Design Arts from Tongji University and a bachelor's degree in Industrial Design from Southwest University of Science and Technology, with a foundation in design theory, business execution, and global collaboration.",
-    ],
-    capabilities: [
-      ["01", "Design Management & Leadership", "Design system architecture, team building from scratch, talent development, performance management, and design operations."],
-      ["02", "AI Product Design", "AI merchant assistant, AI ordering, AI-driven user research, and AI-assisted design workflow."],
-      ["03", "B2B SaaS Design", "Restaurant SaaS, ERP, OMS, AEM, PC, POS, APP, and complex enterprise product experiences."],
-      ["04", "B2C Mini Programs", "Meituan merchant mini programs, ordering, member campaigns, points store, and key-account customization."],
-      ["05", "International Design", "Lazada/Daraz localization, Meituan overseas SaaS design system, and SAP global collaboration."],
-      ["06", "Design Metrics", "CSAT, NPS, ticket volume, reuse rate, efficiency, productivity, and renewal metrics."],
     ],
     timeline: [
       {
@@ -207,14 +119,6 @@ const content = {
         detail: "Co-developed SAP Fiori Design system for a global 40+ designer team. Led Chart Design component library adopted by 3 core product lines with 80%+ component reuse.",
         logo: "assets/logos/sap.svg",
       },
-    ],
-    process: [
-      ["01", "Diagnose", "Identify core problems across merchant operations, supply chain, internationalization, localization, and AI scenarios."],
-      ["02", "Define Strategy", "Translate business metrics, user needs, product constraints, and organization goals into design strategy."],
-      ["03", "Build Systems", "Use design systems, component libraries, guidelines, and assets to improve scalable delivery."],
-      ["04", "AI-Augment", "Use ChatGPT, Codex, Claude, Figma AI, MasterGo AI, and Copilot to improve output and productivity."],
-      ["05", "Measure Value", "Track CSAT, NPS, reuse rate, ticket volume, iteration cycle, and renewal rate."],
-      ["06", "Grow Teams", "Build talent development, design training, performance management, and design culture."],
     ],
     quotes: [
       ["Meituan Experience", "Led intelligent restaurant SaaS design, AI assistant products, and multi-platform design systems across 10+ product lines."],
@@ -301,31 +205,6 @@ function renderSections() {
   const dictionary = content[currentLang];
 
   renderList(
-    "#leadershipPillars",
-    dictionary.pillars,
-    ([title, text]) => `
-      <article class="leadership-card clickable" onclick="location.href='project.html?id=design-management'">
-        <p class="card-label">${title}</p>
-        <p>${text}</p>
-      </article>
-    `
-  );
-
-  renderList("#interviewSignals", dictionary.interviewSignals, (item) => `<li>${item}</li>`);
-
-  renderList(
-    "#capabilityGrid",
-    dictionary.capabilities,
-    ([number, title, text]) => `
-      <article class="capability-card">
-        <strong>${number}</strong>
-        <h3>${title}</h3>
-        <p>${text}</p>
-      </article>
-    `
-  );
-
-  renderList(
     "#timeline",
     dictionary.timeline,
     ({ period, role, company, note, detail, logo }) => {
@@ -349,17 +228,6 @@ function renderSections() {
     }
   );
 
-  renderList(
-    "#processRail",
-    dictionary.process,
-    ([number, title, text]) => `
-      <article class="process-card">
-        <span class="step">${number}</span>
-        <h3>${title}</h3>
-        <p>${text}</p>
-      </article>
-    `
-  );
 }
 
 function renderAll() {
