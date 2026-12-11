@@ -337,12 +337,12 @@ const portfolioProjects = [
     tags: ["设计管理", "团队运营", "设计评审", "人才培养"],
     tagsEn: ["Design Management", "Team Operations", "Design Review", "Talent Growth"],
     facts: [
-      ["16", "作品图片"],
+      ["14", "作品图片"],
       ["管理", "项目方向"],
       ["团队", "核心场景"],
     ],
     factsEn: [
-      ["16", "Portfolio Images"],
+      ["14", "Portfolio Images"],
       ["Management", "Project Direction"],
       ["Team", "Core Scenario"],
     ],
@@ -359,6 +359,7 @@ const portfolioProjects = [
     methodAssets: "建立设计评审机制、需求分级体系、组件治理流程、用户体验管理、AI设计变革和跨职能设计协同机制。",
     methodAssetsEn: "Established design review mechanism, requirement grading system, component governance process, user experience management, AI design transformation, and cross-functional design collaboration mechanism.",
     imageDir: "assets/projects/design-management",
-    imageCount: 16,
+    imageNumbers: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15],
+    imageCount: 14,
   },
 ];

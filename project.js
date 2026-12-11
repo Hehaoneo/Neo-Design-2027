@@ -7,7 +7,8 @@ const currentId = params.get("id") || portfolioProjects[0].id;
 const project = portfolioProjects.find((item) => item.id === currentId);
 
 function imagePath(projectItem, index) {
-  return `${projectItem.imageDir}/${String(index + 1).padStart(2, "0")}.jpg`;
+  const imageNumber = projectItem.imageNumbers?.[index] ?? index + 1;
+  return `${projectItem.imageDir}/${String(imageNumber).padStart(2, "0")}.jpg`;
 }
 
 function localize(projectItem, key) {
@@ -104,7 +105,8 @@ function renderProject() {
       </div>
       <div class="project-gallery">
         ${Array.from({ length: project.imageCount }, (_, index) => {
-          const number = String(index + 1).padStart(2, "0");
+          const imageNumber = project.imageNumbers?.[index] ?? index + 1;
+          const number = String(imageNumber).padStart(2, "0");
           return `
             <figure class="project-image-frame">
               <img loading="lazy" src="${imagePath(project, index)}" alt="${title} image ${number}" />

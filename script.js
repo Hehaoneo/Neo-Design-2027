@@ -7,14 +7,11 @@ const content = {
     heroEyebrow: "Senior Design Manager / Design Director / AI Product Design",
     heroTitle: "10+年设计经验，6年设计管理，AI 设计、B端SaaS 与 C端体验增长。",
     heroText:
-      "美团设计经理、阿里巴巴设计主管、SAP高级用户体验设计师，同济大学设计艺术学硕士。擅长从0到1搭建设计体系与高绩效团队，用设计度量、AI工作流和国际化视野推动业务结果。",
+      "美团设计经理、阿里巴巴设计主管、SAP高级用户体验设计师，同济大学设计艺术学硕士，西南科技大学工业设计。擅长从0到1搭建设计体系与高绩效团队，用设计度量、AI工作流和国际化视野推动业务结果。",
     heroPrimary: "查看设计项目",
     heroSecondary: "查看工作经历",
     profileName: "何浩 / Hao He",
     profileSummary: "设计经理｜美团 · 阿里巴巴 · SAP｜同济大学设计艺术学硕士｜AI产品、B端SaaS、C端小程序、国际化设计。",
-    radarLabel: "能力组合",
-    radarTitle: "设计管理+AI设计+商业设计",
-    radarText: "从设计策略、团队管理、设计体系到业务指标，用真实项目和可量化结果证明设计价值。",
     workEyebrow: "Selected Projects",
     workTitle: "设计项目",
 
@@ -23,18 +20,12 @@ const content = {
     proofEyebrow: "Career Highlights",
     proofTitle: "职业亮点",
     caseCta: "查看完整详情",
-    metrics: [
-      ["10+年", "互联网设计经验"],
-      ["6年", "设计管理实战"],
-      ["20人", "最大团队规模"],
-      ["10+", "产品线覆盖"],
-    ],
     timeline: [
       {
         period: "2023 - 至今",
         role: "设计经理",
         company: "美团",
-        note: "AI设计转型，管理20人团队",
+        note: "AI设计转型，AI Design&AI Coding",
         detail: "统筹管理12-20人设计团队，负责餐饮SaaS智能化设计、AI智能助手、C端小程序、B端PC、POS、APP等核心产品；满意度提升30%，工单量降低20%，海外业务NPS达+40。",
         logo: "assets/logos/meituan.png",
       },
@@ -69,15 +60,12 @@ const content = {
     heroEyebrow: "Senior Design Manager / Design Lead / AI Product Design",
     heroTitle: "10+ years of design experience, 6 years in design management, driving AI design, B2B SaaS, and consumer experience growth.",
     heroText:
-      "Design Manager at Meituan, Design Lead at Alibaba, and Senior UX Designer at SAP China. MA in Design from Tongji University. Specialized in AI product design, B2B SaaS, consumer mini programs, internationalization, design systems, and design metrics.",
+      "Design Manager at Meituan, Design Lead at Alibaba, and Senior UX Designer at SAP China. MA in Design from Tongji University, with an Industrial Design background from Southwest University of Science and Technology. Specialized in building design systems and high-performing teams from the ground up, using design metrics, AI workflows, and a global perspective to drive business outcomes.",
     heroPrimary: "View Design Projects",
     heroSecondary: "View Work Experience",
     profileName: "Hao He",
     profileSummary:
       "Design Manager | Meituan · Alibaba · SAP | MA Design, Tongji University | AI Product, B2B SaaS, B2C Mini Programs, International Design.",
-    radarLabel: "Capability mix",
-    radarTitle: "Design Management + AI Design + Business Design",
-    radarText: "From design strategy, team leadership, and design systems to measurable business outcomes.",
     workEyebrow: "Selected Projects",
     workTitle: "Design Projects",
     workText:
@@ -88,18 +76,12 @@ const content = {
     proofEyebrow: "Portfolio Evidence",
     proofTitle: "Career Highlights",
     caseCta: "View full case",
-    metrics: [
-      ["10+Y", "Design Experience"],
-      ["6Y", "Design Management"],
-      ["20", "Largest Team Size"],
-      ["10+", "Product Lines"],
-    ],
     timeline: [
       {
         period: "2023 - Present",
         role: "Design Manager",
         company: "Meituan",
-        note: "AI design transformation, 20-member team",
+        note: "AI design transformation, AI Design & AI Coding",
         detail: "Led a 12-20 member design team across intelligent restaurant SaaS, AI assistant products, consumer mini programs, B2B PC, POS, and APP. Improved satisfaction by 30%, reduced ticket volume by 20%, and achieved overseas NPS +40.",
         logo: "assets/logos/meituan.png",
       },
@@ -153,19 +135,6 @@ function setTextContent() {
   document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
   document.title = currentLang === "zh" ? "何浩作品集 2026" : "He Hao Portfolio 2026";
   $("[data-lang-toggle]").textContent = currentLang === "zh" ? "EN" : "中";
-}
-
-function renderMetrics() {
-  $("#heroMetrics").innerHTML = content[currentLang].metrics
-    .map(
-      ([value, label]) => `
-        <div class="metric-card">
-          <strong>${value}</strong>
-          <span>${label}</span>
-        </div>
-      `
-    )
-    .join("");
 }
 
 function renderWorks() {
@@ -232,7 +201,6 @@ function renderSections() {
 
 function renderAll() {
   setTextContent();
-  renderMetrics();
   renderWorks();
   renderSections();
 }
