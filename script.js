@@ -2,8 +2,6 @@ const content = {
   zh: {
     brandName: "何浩 / Hao He",
     brandRole: "高级设计主管 / 设计总监",
-    navWork: "设计项目",
-    navExperience: "工作经历",
     heroEyebrow: "Senior Design Manager / Design Director / AI Product Design",
     heroTitle: "10+年设计经验，6年设计管理，AI 设计、B端SaaS 与 C端体验增长。",
     heroText:
@@ -55,8 +53,6 @@ const content = {
   en: {
     brandName: "Hao He",
     brandRole: "Senior Design Manager / Design Lead",
-    navWork: "Work",
-    navExperience: "Experience",
     heroEyebrow: "Senior Design Manager / Design Lead / AI Product Design",
     heroTitle: "10+ years of design experience, 6 years in design management, driving AI design, B2B SaaS, and consumer experience growth.",
     heroText:
@@ -208,19 +204,6 @@ function renderAll() {
 $("[data-lang-toggle]").addEventListener("click", () => {
   currentLang = currentLang === "zh" ? "en" : "zh";
   renderAll();
-});
-
-$(".nav-toggle").addEventListener("click", () => {
-  const nav = $(".nav-links");
-  const isOpen = nav.classList.toggle("is-open");
-  $(".nav-toggle").setAttribute("aria-expanded", String(isOpen));
-});
-
-$(".nav-links").addEventListener("click", (event) => {
-  if (event.target.tagName === "A") {
-    $(".nav-links").classList.remove("is-open");
-    $(".nav-toggle").setAttribute("aria-expanded", "false");
-  }
 });
 
 const dialogCloseButton = $("[data-dialog-close]");

@@ -87,6 +87,10 @@ a {
   backdrop-filter: blur(18px);
 }
 
+.site-header.portfolio-header {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
 .brand {
   display: inline-flex;
   gap: 12px;
@@ -151,7 +155,6 @@ a {
 }
 
 .language-toggle,
-.nav-toggle,
 .dialog-close {
   color: var(--text);
   border: 1px solid var(--line);
@@ -161,10 +164,6 @@ a {
 
 .language-toggle {
   min-width: 56px;
-}
-
-.nav-toggle {
-  display: none;
 }
 
 .section-grid,
@@ -900,42 +899,6 @@ main#projectRoot > section.project-hero > div.project-info-card > div.project-in
   .site-header {
     grid-template-columns: auto auto auto;
     justify-content: space-between;
-  }
-
-  .nav-toggle {
-    display: inline-grid;
-    place-items: center;
-    width: 44px;
-    height: 40px;
-  }
-
-  .nav-toggle span {
-    width: 18px;
-    height: 2px;
-    margin: 3px 0;
-    background: var(--text);
-  }
-
-  .nav-links {
-    position: absolute;
-    top: calc(100% + 8px);
-    right: 0;
-    left: 0;
-    display: none;
-    flex-direction: column;
-    padding: 10px;
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    background: rgba(255, 255, 255, 0.96);
-    box-shadow: var(--soft-shadow);
-  }
-
-  .nav-links.is-open {
-    display: flex;
-  }
-
-  .nav-links a {
-    min-height: 44px;
   }
 
   .hero {
